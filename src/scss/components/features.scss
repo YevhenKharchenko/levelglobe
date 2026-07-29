@@ -4,8 +4,8 @@
 }
 
 .features-bg-wrapper {
-  padding-top: 60px;
-  padding-bottom: 60px;
+  padding-top: 64px;
+  padding-bottom: 64px;
   max-width: 375px;
   margin-left: auto;
   margin-right: auto;
@@ -40,14 +40,14 @@
 
 .features-text-wrapper {
   @include media(desktop) {
-    max-width: 736px;
+    max-width: 544px;
   }
 }
 
 .features-list {
   display: flex;
   flex-direction: column;
-  gap: 24px;
+  gap: 16px;
 
   @include media(desktop) {
   }
@@ -59,12 +59,12 @@
 }
 
 .features-item-title {
-  font-family: 'Fredoka', sans-serif;
-  font-weight: 500;
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
   font-size: 18px;
   line-height: 1.5;
-  color: #5326a1;
-  margin-bottom: 8px;
+  color: #fe5700;
+  margin-bottom: 4px;
 
   @include media(desktop) {
     font-size: 20px;
@@ -72,11 +72,11 @@
 }
 
 .features-item-text {
-  font-family: 'Fredoka', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-weight: 400;
   font-size: 16px;
   line-height: 1.5;
-  color: #5326a1;
+  color: #1e2838;
 
   @include media(desktop) {
     font-size: 18px;
@@ -88,7 +88,7 @@
   margin-right: auto;
 
   @include media(desktop) {
-    min-width: 339px;
+    min-width: 543px;
     margin: 0;
   }
 }

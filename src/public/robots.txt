@@ -3,4 +3,4 @@ Disallow: /admin/
 Disallow: /private/
 Allow: /
 
-Sitemap: https://digitalharbor.pro/sitemap.xml
+Sitemap: https://levelglobe.site/sitemap.xml

@@ -3,8 +3,8 @@
   }
 }
 .reviews-bg-wrapper {
-  padding-top: 60px;
-  padding-bottom: 60px;
+  padding-top: 64px;
+  padding-bottom: 64px;
   max-width: 375px;
   margin-left: auto;
   margin-right: auto;
@@ -26,10 +26,9 @@
 }
 
 .reviews-swiper-container {
-  max-width: 300px;
+  max-width: 256px;
   margin-left: auto;
   margin-right: auto;
-  overflow: hidden;
 
   @include media(desktop) {
     max-width: 1440px;
@@ -48,37 +47,33 @@
 }
 
 .reviews-slide {
-  background: #fbd8b2;
-  border: 2px solid #b56a35;
+  background: #f2f5f7;
   border-radius: 16px;
-  padding: 14px;
-  max-width: 300px;
+  padding: 24px;
+  display: flex !important;
+  flex-direction: column;
+  max-width: 256px;
+  min-height: 199px;
 
   @include media(desktop) {
-    max-width: 352px;
+    min-height: 211px;
   }
 }
 
-.reviews-item-rating {
-  font-family: 'Fredoka', sans-serif;
-  font-weight: 500;
-  font-size: 24px;
-  line-height: 1.3;
-  color: #b56a35;
-  margin-bottom: 8px;
+.reviews-star-img {
+  margin-bottom: 16px;
 
   @include media(desktop) {
-    font-size: 28px;
   }
 }
 
 .reviews-item-text {
-  font-family: 'Fredoka', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-weight: 400;
   font-size: 16px;
   line-height: 1.5;
-  color: #5326a1;
-  margin-bottom: 8px;
+  color: #1e2838;
+  margin-bottom: 16px;
 
   @include media(desktop) {
     font-size: 18px;
@@ -86,12 +81,13 @@
 }
 
 .reviews-item-name {
-  font-family: 'Fredoka', sans-serif;
-  font-weight: 500;
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
   font-size: 18px;
   line-height: 1.5;
   text-align: right;
-  color: #5326a1;
+  color: #fe5700;
+  margin-top: auto;
 
   @include media(desktop) {
     font-size: 20px;

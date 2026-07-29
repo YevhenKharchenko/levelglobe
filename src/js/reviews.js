@@ -20,7 +20,7 @@ reviewsSwiper = new Swiper('.reviews-swiper-container', {
       centeredSlides: false,
       allowTouchMove: false,
       grabCursor: false,
-      slidesPerView: 3,
+      slidesPerView: 4,
       spaceBetween: 0,
     },
   },
