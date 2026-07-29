@@ -1,0 +1,60 @@
+.cta-section {
+  background: #059af6;
+
+  @include media(desktop) {
+  }
+}
+
+.cta-bg-wrapper {
+  padding-top: 60px;
+  padding-bottom: 60px;
+  max-width: 375px;
+  margin-left: auto;
+  margin-right: auto;
+
+  @include media(desktop) {
+    padding-top: 80px;
+    padding-bottom: 80px;
+    max-width: 1440px;
+  }
+}
+
+.cta-container {
+  @include media(desktop) {
+  }
+}
+
+.cta-content-wrapper {
+  @include media(desktop) {
+  }
+}
+
+.cta-title {
+  text-align: center;
+  margin-bottom: 16px;
+
+  @include media(desktop) {
+  }
+}
+
+.cta-text {
+  font-family: 'Fredoka', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  text-align: center;
+  color: #feffff;
+  margin-bottom: 48px;
+
+  @include media(desktop) {
+    font-size: 18px;
+    margin-bottom: 52px;
+  }
+}
+
+.cta-btn {
+  @include media(desktop) {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
